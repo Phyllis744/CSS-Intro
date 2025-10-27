@@ -1,0 +1,35 @@
+ body{
+    background: color hotpink;
+    color: rgb(255, 153, 0);
+    font-family: Arial, sans-serif;
+    font-size: 2rem;
+    margin: 0;
+    border:5px solid #ff8614;
+    padding: 40px;
+ }
+ h1{
+    color: deeppink;
+    text-align: center;
+    text-transform: uppercase }
+p{
+    color: color #fffaf4;
+    font-size: 18px;
+    margin: 20px;
+    line-height: 1.6;
+    text-align: center;
+ }
+ button{
+    background-color: #ffe6f2; 
+    color:  hotpink;
+    width: auto;
+    height: auto;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: Thickness;
+    display: inline-block;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 50px;
+    cursor: pointer;
+    
+ }

@@ -1,0 +1,26 @@
+    body{
+        background-color: lightblue;
+        margin: auto;
+        padding: 10px;
+        border: 2px dashed navy;
+    }
+    h1{
+        color: darkblue;
+        text-align: center;
+        margin-top: 0;
+        text-decoration: underline;
+    }
+    p{
+        font-size: 1.2rem;
+        line-height: 1.5;
+    }
+    .elaborated{
+        font-weight: bold;
+        font-style: normal;
+        color: darkseagreen;
+    }
+    #conclusion{
+        font-style: italic;
+        text-align: justify;
+        color: darkgoldenrod;
+    }
